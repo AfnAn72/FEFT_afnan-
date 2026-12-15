@@ -1,0 +1,48 @@
+<html>
+    <head>
+        <title> login page</title>
+    </head>
+    <style>
+        form{
+          border: 1px solid black;
+            width: 350px;
+            margin: 150px auto;
+            border-radius: 20px;
+            text-align: center;
+        }
+        .h1{
+            text-align: center;
+        }
+        .name,.pass{
+            
+            padding: 10px;
+            margin: 10px;
+            border-radius: 20px;
+        }
+        #login{
+            padding: 10px 80px;
+        }
+        .butt{
+            padding: 10px 50px;
+        }
+        
+    </style>
+    <body>
+        <form> 
+<h1 class="h1"> INSTAGRAM LOGIN PAGE </h1>
+<input type="text" name="username" class="name" placeholder="username">
+<input type="text" name="password" class="pass" placeholder="password" ><br><br>
+<input type="button" name="login" id="login" value="login" onclick="change()"> <br><br>
+<input type="button" name="forgotPassword" class="butt" value="forgot password" onclick="alert('reset')"><br><br> 
+<script>
+    function change(){
+    document.getElementById("login").value = "Logging in...";
+    
+    
+
+
+    };
+</script>
+</form>
+</body>
+</html>

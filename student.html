@@ -1,0 +1,49 @@
+<html>
+    <head>
+        <style>
+            form{
+                border:1px solid black;
+                width: 350px;
+                text-align: center;
+                margin: 150px auto;
+            }
+            label{
+               text-align: left;
+            }
+            .textname,input{
+                padding-left: 40px;
+            }
+            .idname{
+                margin-left: 25px;
+            }
+            .course{
+                margin-right: 20px;
+            }
+            .Gender{
+                margin-right: 90px;
+            }
+            .male{
+                margin-right: 70px;
+            }
+        </style>
+        <body>
+            <form>   
+            <h1> stu freg form</h1>
+            <hr>
+            <label class="name"> stu name</label>
+            <input type="text" name="name" class="textname"><br><br>
+            <label> stu id</label>
+            <input type="number" name="id" class="idname"><br><br>
+            <label class="course">course</label>
+            <select>
+                <option value="cs">Computer Science</option>
+                <option value="it">Information Technology</option>
+                <option value="ec">Electronics and Communication</option>
+            </select><br><br>
+            <label class="gender"> gender</label>
+            <input type="radio" name="gender" value="male" class="male"> 
+            <input type="radio" name="gender" value="female"> Female<br><br>
+            </form>
+        </body>
+    </head>
+</html>

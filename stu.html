@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <body>
+            <h1> stu marks </h1>
+            <input type="numbers" id="grade" name="marks">
+            <button type="button" onclick="checkgrade()">check</button>
+            <h3 id="result"> </h3>
+            <script>
+                function checkgrade(){
+                    let marks=document.getElementById("grade").value;
+                    let grade=" ";
+                    if (marks > 90){
+                        grade="A+";
+                    }
+                    else if (marks > 80) {
+                        grade="A";
+                    }
+                    else if (marks > 75){
+                        grade="B+";
+                    }
+                    else if (marks > 70){
+                        grade="B";
+                    }
+                    else if (marks > 70){
+                        grade="B";
+                    }
+                    else if (marks > 40){
+                        grade="f";
+                    }
+                    document.getElementById("result").innerHTML="grade" + grade; 
+                }
+
+            </script>
+        </body>
+    </head>
+</html>

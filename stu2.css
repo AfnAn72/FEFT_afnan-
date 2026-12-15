@@ -1,0 +1,65 @@
+h1 {
+    text-align: center;
+    color: red;
+    background-color: lightgrey;
+    padding: 15px;
+}
+
+hr {
+    height: 3px;
+    background-color: black;
+    
+}
+
+form {
+    border: 2px solid black;
+    width: 1000px;
+    margin: 40px auto;
+    padding: 25px;
+}
+
+h2 {
+    text-align: center;
+    color: blue;
+    margin-bottom: 30px;
+}
+
+label {
+    margin-left: 40px;
+    padding: 5px;
+}
+
+/* Input class */
+.inp {
+    margin-left: 500px;
+    padding: 8px;
+    width: 300px;
+}
+
+/* Textarea class */
+.area {
+    margin-left: 500px;
+    padding: 8px;
+    width: 300px;
+    height: 60px;
+margin-bottom:20px;
+}
+
+/* File class */
+.file {
+    margin-left: 500px;
+    padding: 8px;
+}
+
+/* Submit button */
+.btn1 {
+br
+    margin-left: 200px;
+    padding: 10px 25px;
+}
+
+/* Reset button */
+.btn2 {
+    margin-left:800px;
+    padding: 10px 25px;
+}

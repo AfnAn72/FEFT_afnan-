@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>MCA and BCA Event</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #eeeeee;
+            color: #222222;
+        }
+
+        .menu {
+            background-color: #1f3a60;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        .box {
+            background-color: white;
+            margin: 15px;
+            padding: 20px;
+            border: 1px solid #cccccc;
+        }
+
+        h1, h3 {
+            text-align: center;
+            color: #1f3a60;
+        }
+
+        h2 {
+            color: #1f3a60;
+        }
+
+        .form-box {
+            width: 320px;
+            margin: auto;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border: 1px solid #cccccc;
+        }
+
+        input, select {
+            width: 95%;
+            padding: 6px;
+            margin-top: 4px;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            background-color: #1f3a60;
+            color: white;
+            border: none;
+            padding: 8px;
+            width: 100%;
+        }
+
+        .card {
+            display: inline-block;
+            width: 28%;
+            vertical-align: top;
+            border: 1px solid #cccccc;
+            padding: 10px;
+            margin: 10px;
+            background-color: #fafafa;
+            text-align: center;
+        }
+
+        audio {
+            width: 220px;
+            height: 140px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #bbbbbb;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #e6ecf5;
+        }
+
+        .footer {
+            background-color: #1f3a60;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu">
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#venue">Venue</a>
+        <a href="#guests">Guests</a>
+        <a href="#awards">Awards</a>
+    </div>
+
+    <div id="home" class="box">
+        <h1>Department Tech Fest 2026</h1>
+        <h3>MCA and BCA Department</h3>
+        <p align="center">Welcome to our department event page. Register below to take part in coding, web design, and quiz events.</p>
+        <hr>
+        <div class="form-box">
+            <h3>Registration</h3>
+            <form action="#">
+                <label>Name:</label><br>
+                <input type="text" name="name"><br>
+
+                <label>Class:</label><br>
+                <select name="course">
+                    <option>BCA</option>
+                    <option>MCA</option>
+                </select><br>
+
+                <label>Event:</label><br>
+                <select name="event">
+                    <option>Coding</option>
+                    <option>DJ BOOTH</option>
+                    <option>AD MAKING</option>
+                </select><br>
+
+                <label>Email:</label><br>
+                <input type="text" name="email"><br>
+
+                <input type="submit" value="Submit" class="btn">
+            </form>
+        </div>
+    </div>
+
+    <div id="events" class="box">
+        <h2>Events</h2>
+        <hr>
+
+        <div class="card">
+            <h4>Coding Event</h4>
+            <img src="./pexels-coding-1841550_1920.jpg" alt="Coding Event" width="220" height="140">
+            <p>HTML, CSS, and JavaScript coding round.</p>
+        </div>
+
+        <div class="card">
+            <h4>DJ BOOTH</h4>
+            <audio controls>
+                <source src="./miromaxmusic-dance-techno-no-copyright-dj-music-643176.mp3" type="audio/mpeg">
+            </audio>
+            <p>DJ NIGHT FROM 6-8 PM.</p>
+        </div>
+
+        <div class="card">
+            <h4>AD MAKING</h4>
+            <video width="220" height="140" controls>
+                <source src="./22192-326722755_medium.mp4" type="video/mp4">
+            </video>
+            <p>Short event making AD's</p>
+        </div>
+    </div>
+
+    <div id="venue" class="box">
+        <h2>Venue</h2>
+        <hr>
+        <p><b>Place:</b> Alliance University, CS Block</p>
+        <p><b>Date:</b> 3 December 2026, 10:00 AM</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d124534.07427407037!2d77.55138353320311!3d12.733646891675793!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae6e511486348b%3A0xd89a0e9710f980c7!2sAlliance%20University!5e0!3m2!1sen!2sin!4v1796207829476!5m2!1sen!2sin" width="600" height="350"></iframe>
+    </div>
+
+    <div id="guests" class="box">
+        <h2>HOD</h2>
+        <hr>
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Role</th>
+                <th>LinkedIn</th>
+            </tr>
+            <tr>
+                <td>Professor Lenin</td>
+                <td>HOD, MCA</td>
+                <td><a href="https://www.linkedin.com/in/dr-j-lenin-f-27ba76279/" target="_blank">LinkedIn Profile</a></td>
+            </tr>
+        </table>
+    </div>
+
+    <div id="awards" class="box">
+        <h2>Awards</h2>
+        <hr>
+        <ul>
+            <li><b>1st Prize:</b> Trophy and Certificate</li>
+            <li><b>2nd Prize:</b> Medal and Certificate</li>
+            <li><b>All Participants:</b> E-Certificate</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        MCA and BCA Department Event<br>
+        Contact: +91 6366198001 | Email: deptfest@alliance.edu.in
+    </div>
+
+</body>
+</html>

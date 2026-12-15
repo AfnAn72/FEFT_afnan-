@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport"
+ content="width=device-width, initial-scale=1.0">
+ <title>Student Registration</title>
+ <style>
+ body {
+  font-family: Arial;
+  margin: 30px;
+ }
+ form {
+  width: 400px;
+  margin: auto;
+  border: 2px solid black;
+  padding: 35px;
+  border-radius: 10px;
+  box-sizing: border-box;
+ }
+ input[type="text"],
+ input[type="email"],
+ input[type="password"],
+ select,
+ textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0 15px;
+ }
+ label {
+  display: block;
+ }
+ .radio-options,
+ .skill-options {
+  margin: 5px 0 15px;
+ }
+ .radio-options input,
+ .skill-options input {
+  width: auto;
+ }
+ .radio-options label,
+ .skill-options label {
+  display: inline;
+ }
+ button {
+  display: block;
+  margin: auto;
+  padding: 10px 20px;
+ }
+ 
+ </style>
+</head>
+<body>
+<h1 align="center">Student Registration Form</h1>
+<hr>
+
+<form>
+    <label>Student Reg ID:</label><br>
+<input type="text" name="id"><br><br>
+ <label>Student Name:</label>
+ <input type="text" required>
+ <label>Student Phone:</label><br>
+<input type="number" name="phone"><br><br>
+ <label>Gender:</label><br>
+ <div class="radio-options">
+  <input type="radio" id="male" name="gender" value="Male">
+  <label for="male">Male</label>
+  <input type="radio" id="female" name="gender" value="Female">
+  <label for="female">Female</label>
+ </div>
+ <label>Course:</label>
+ <select>
+ <option>MCA</option>
+ <option>BCA</option>
+ <option>M.Tech</option>
+ </select>
+<label>Student Subject:</label><br>
+<input type="text" name="subject"><br><br>
+ <label>Address:</label>
+ <textarea rows="4"></textarea>
+  <label>Student Feedback:</label><br>
+<textarea name="feedback"></textarea><br><br>
+<label>Student Resume:</label><br>
+<input type="file" name="resume"><br><br>
+ <button type="submit">Register</button>
+  
+
+</form>
+</body>
+</html>
