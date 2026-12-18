@@ -1,9 +1,78 @@
-<html>
-    <head>
-        <title> Home page</title>
-    </head>
-    <body>
-        <h1> wellcome to HOME PAGE! </h1>
-    </body>
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <a href="/" class="active">Home</a>
+        <a href="/about">About</a>
+        <a href="/services">Services</a>
+        <a href="/contact">Contact</a>
+        <a href="/settings">Settings</a>
+    </div>
+
+    <div class="content">
+    <h1>Welcome to my Website</h1>
+    <p>This website is made using HTML, CSS, JavaScript and Node.js.</p>
+    <button onclick="sayHello()">Click Me</button>
+    <p id="msg"></p>
+
+    <div class="intro">
+        <h2>What You Can Explore</h2>
+        <p>Learn more about this website, get in touch, or try the interactive features.</p>
+        <div class="feature-list">
+            <div class="feature">
+                <h3>About Us</h3>
+                <p>Discover the ideas and technologies behind this project.</p>
+                <a href="/about">Read more</a>
+            </div>
+            <div class="feature">
+                <h3>Contact</h3>
+                <p>Send a message and let us know what you think.</p>
+                <a href="/contact">Get in touch</a>
+            </div>
+            <div class="feature">
+                <h3>Services</h3>
+                <p>Explore the services available on this website.</p>
+                <a href="/services">View services</a>
+            </div>
+            <div class="feature">
+                <h3>Settings</h3>
+                <p>Choose preferences for your browsing experience.</p>
+                <a href="/settings">Open settings</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="why-visit">
+        <h2>Why Visit This Website?</h2>
+        <p>It is a simple example of a complete website built with modern web basics.</p>
+        <div class="highlight-list">
+            <div class="highlight">
+                <h3>Simple Navigation</h3>
+                <p>Move easily between the home, about, and contact pages.</p>
+            </div>
+            <div class="highlight">
+                <h3>Responsive Design</h3>
+                <p>The layout adapts to smaller screens for a better mobile experience.</p>
+            </div>
+            <div class="highlight">
+                <h3>Interactive Features</h3>
+                <p>Try the button and see JavaScript respond directly in your browser.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function sayHello(){
+            document.getElementById("msg").innerHTML="Hello! Thanks for visiting."
+        }
+    </script>
+    </div>
+
+</body>
 </html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Settings</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="navbar">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/services">Services</a>
+        <a href="/contact">Contact</a>
+        <a href="/settings" class="active">Settings</a>
+    </div>
+
+    <div class="content">
+        <h1>Settings</h1>
+        <p>Choose preferences for your website experience.</p>
+
+        <label class="setting">
+            <input type="checkbox" id="welcomeMessages">
+            Show welcome messages
+        </label>
+        <label class="setting">
+            <input type="checkbox" id="compactLayout">
+            Use compact layout
+        </label>
+        <button onclick="saveSettings()">Save Settings</button>
+        <p id="settingsMessage"></p>
+
+        <script>
+            function saveSettings(){
+                const welcome=document.getElementById("welcomeMessages").checked
+                const compact=document.getElementById("compactLayout").checked
+                localStorage.setItem("welcomeMessages", welcome)
+                localStorage.setItem("compactLayout", compact)
+                document.getElementById("settingsMessage").innerHTML="Settings saved."
+            }
+
+            document.getElementById("welcomeMessages").checked=
+                localStorage.getItem("welcomeMessages")==="true"
+            document.getElementById("compactLayout").checked=
+                localStorage.getItem("compactLayout")==="true"
+        </script>
+    </div>
+</body>
+</html>
